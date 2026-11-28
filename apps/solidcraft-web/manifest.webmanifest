@@ -1,6 +1,6 @@
 {
-  "name": "SolidCraft",
-  "short_name": "SolidCraft",
+  "name": "ShentharoCraft",
+  "short_name": "ShentharoCraft",
   "description": "Open-source parametric CAD built in Rust.",
   "start_url": "./",
   "scope": "./",

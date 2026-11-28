@@ -1,4 +1,18 @@
-# SolidCraft — instructions for agents
+# ShentharoCraft — instructions for agents
+
+## Fork direction
+
+This fork is ShentharoCraft, based on tangency-labs/solidcraft. The owner wants
+Fusion-familiar navigation, tool organization, sketch workflows and timeline
+interactions while preserving SolidCraft's modelling, local operation, browser
+support and command/MCP automation. Implement and verify these incrementally.
+Use ShentharoCraft for new user-facing product branding. The upstream naming rule
+below applies to compatibility identifiers: keep existing crate names, commands,
+file formats, settings paths and environment variables until a migration is designed.
+Preserve upstream attribution and licensing. Use original assets and independent
+implementations based on public documentation and general CAD conventions.
+The fork remote is github.com/shentharo/solidcraft; upstream contribution and claim
+instructions below apply only when contributing to tangency-labs/solidcraft.
 
 SolidCraft is a clean-room, open-source, pure-Rust parametric 3D CAD application:
 sketches with a constraint solver, a parametric timeline of features, a B-rep

@@ -1,3 +1,12 @@
+# ShentharoCraft
+
+An independent fork of [SolidCraft](https://github.com/tangency-labs/solidcraft),
+aiming for Fusion-familiar CAD workflows while retaining SolidCraft's local,
+open-source, Rust-based modelling and MCP automation. This is the development
+direction, not a claim of feature parity. Initial branding work is in progress.
+
+The upstream documentation and attribution follow below.
+
 <p align="center">
   <img src="assets/icons/app/linux/exports/hicolor/256x256/apps/ai.storyteller.solidcraft.png" width="96" height="96" alt="SolidCraft" />
 </p>
